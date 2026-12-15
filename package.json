@@ -27,11 +27,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/robobryce/pi-session-identity.git"
+    "url": "git+https://github.com/brycelelbach/pi-session-identity.git"
   },
-  "homepage": "https://github.com/robobryce/pi-session-identity#readme",
+  "homepage": "https://github.com/brycelelbach/pi-session-identity#readme",
   "bugs": {
-    "url": "https://github.com/robobryce/pi-session-identity/issues"
+    "url": "https://github.com/brycelelbach/pi-session-identity/issues"
   },
   "engines": {
     "node": ">=22.19.0"

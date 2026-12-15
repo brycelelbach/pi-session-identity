@@ -16,7 +16,7 @@ Pi's built-in bash tool already exposes `PI_SESSION_FILE` in current releases. T
 Pin the installation to an immutable commit:
 
 ```bash
-pi install git:github.com/robobryce/pi-session-identity@COMMIT
+pi install git:github.com/brycelelbach/pi-session-identity@COMMIT
 ```
 
 Replace `COMMIT` with a full commit SHA from this repository. Pi loads `src/index.ts` through the package's `pi.extensions` metadata.
